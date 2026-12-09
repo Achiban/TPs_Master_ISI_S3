@@ -1,0 +1,5 @@
+Cas,Architecture,SMOTE,Dropout,Accuracy,Precision,Recall,F1-score,AUC,Epochs
+CAS 1 - Modèle de départ,128 → 64 → 32,Oui,Oui,0.9316,0.8947,0.9366,0.9152,0.9815,56
+CAS 2 - Sans équilibrage,128 → 64 → 32,Non,Oui,0.9327,0.9216,0.9063,0.9139,0.9766,14
+CAS 3 - Sans Dropout,128 → 64 → 32,Oui,Non,0.9479,0.9315,0.9366,0.9341,0.978,35
+CAS 4 - Architecture 64 → 32,64 → 32,Oui,Oui,0.9381,0.918,0.9256,0.9218,0.9803,71
